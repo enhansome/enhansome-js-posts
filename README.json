@@ -16,10 +16,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-25T18:43:02Z",
-            "open_issues": 976,
+            "open_issues": 978,
             "owner": "angular",
             "repo": "angular",
-            "stars": 101605,
+            "stars": 101504,
             "topics": [
               "angular",
               "javascript",
@@ -87,7 +87,7 @@
             "open_issues": 1,
             "owner": "sindresorhus",
             "repo": "ky",
-            "stars": 17215,
+            "stars": 17225,
             "topics": [
               "fetch",
               "http-client",
@@ -117,7 +117,7 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T18:54:38Z",
-            "open_issues": 286,
+            "open_issues": 287,
             "owner": "apexcharts",
             "repo": "apexcharts.js",
             "stars": 15188,
@@ -217,7 +217,7 @@
             "open_issues": 91,
             "owner": "electron",
             "repo": "fiddle",
-            "stars": 7797,
+            "stars": 7796,
             "topics": [
               "desktop",
               "electron",
@@ -295,11 +295,11 @@
             "id": 1101924225,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T21:59:58Z",
+            "last_commit": "2026-11-28T18:38:36Z",
             "open_issues": 4,
             "owner": "dembrandt",
             "repo": "dembrandt",
-            "stars": 4099,
+            "stars": 4101,
             "topics": [
               "brand-audits",
               "claude-code",
@@ -460,7 +460,7 @@
             "open_issues": 27,
             "owner": "AriaMinaei",
             "repo": "pretty-error",
-            "stars": 1524,
+            "stars": 1525,
             "topics": []
           },
           "first_seen": "2026-08-28T23:04:45.908Z"
@@ -853,7 +853,7 @@
             "open_issues": 1,
             "owner": "Chalarangelo",
             "repo": "30-seconds-of-code",
-            "stars": 129627,
+            "stars": 129631,
             "topics": [
               "astro",
               "awesome-list",
@@ -888,7 +888,7 @@
             "open_issues": 10,
             "owner": "leonardomso",
             "repo": "33-js-concepts",
-            "stars": 66532,
+            "stars": 66530,
             "topics": [
               "angular",
               "concepts",
@@ -923,7 +923,7 @@
             "open_issues": 56,
             "owner": "lydiahallie",
             "repo": "javascript-questions",
-            "stars": 65256,
+            "stars": 65254,
             "topics": []
           },
           "first_seen": "2026-08-28T23:04:45.908Z"
@@ -944,7 +944,7 @@
             "open_issues": 0,
             "owner": "mjavascript",
             "repo": "mastering-modular-javascript",
-            "stars": 3965,
+            "stars": 3964,
             "topics": [
               "book",
               "book-series",
@@ -978,7 +978,7 @@
             "open_issues": 139,
             "owner": "goldbergyoni",
             "repo": "nodebestpractices",
-            "stars": 105777,
+            "stars": 105773,
             "topics": [
               "best-practices",
               "es6",
@@ -1018,7 +1018,7 @@
             "open_issues": 1,
             "owner": "sindresorhus",
             "repo": "got",
-            "stars": 14964,
+            "stars": 14965,
             "topics": [
               "http",
               "http-client",
@@ -1046,7 +1046,7 @@
             "open_issues": 15,
             "owner": "lukeed",
             "repo": "kleur",
-            "stars": 1735,
+            "stars": 1740,
             "topics": []
           },
           "first_seen": "2026-08-28T23:04:45.908Z"
@@ -1067,7 +1067,7 @@
             "open_issues": 44,
             "owner": "salsita",
             "repo": "node-pg-migrate",
-            "stars": 1496,
+            "stars": 1495,
             "topics": [
               "api",
               "cockroach",
@@ -1131,11 +1131,11 @@
             "id": 133442384,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:49:38Z",
-            "open_issues": 1766,
+            "last_commit": "2026-11-28T12:14:35Z",
+            "open_issues": 1767,
             "owner": "denoland",
             "repo": "deno",
-            "stars": 108952,
+            "stars": 108955,
             "topics": [
               "deno",
               "javascript",
@@ -1210,11 +1210,11 @@
             "id": 20929025,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:27:30Z",
-            "open_issues": 5315,
+            "last_commit": "2026-11-28T15:14:01Z",
+            "open_issues": 5323,
             "owner": "microsoft",
             "repo": "TypeScript",
-            "stars": 111926,
+            "stars": 111937,
             "topics": [
               "javascript",
               "language",
@@ -1373,7 +1373,7 @@
             "open_issues": 21,
             "owner": "learn-vuejs",
             "repo": "vue-patterns",
-            "stars": 2936,
+            "stars": 2935,
             "topics": [
               "vue",
               "vue-components",
@@ -1424,7 +1424,7 @@
             "id": 1101868212,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T16:53:36Z",
+            "last_commit": "2026-11-28T20:48:03Z",
             "open_issues": 2,
             "owner": "adrianjanocko",
             "repo": "toastflow",
@@ -1467,7 +1467,7 @@
             "open_issues": 0,
             "owner": "GoogleChromeLabs",
             "repo": "critters",
-            "stars": 3421,
+            "stars": 3422,
             "topics": [
               "critical-css",
               "css",
@@ -1500,7 +1500,7 @@
             "open_issues": 42,
             "owner": "huggingface",
             "repo": "Mongoku",
-            "stars": 1428,
+            "stars": 1427,
             "topics": [
               "admin",
               "administration",
@@ -1537,7 +1537,7 @@
             "open_issues": 103,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 543922,
+            "stars": 544367,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1564,7 +1564,7 @@
             "open_issues": 48,
             "owner": "DopplerHQ",
             "repo": "awesome-interview-questions",
-            "stars": 85793,
+            "stars": 85801,
             "topics": [
               "android-interview-questions",
               "angularjs-interview-questions",
@@ -1597,10 +1597,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-09-04T01:13:20Z",
-            "open_issues": 49,
+            "open_issues": 51,
             "owner": "enaqx",
             "repo": "awesome-react",
-            "stars": 75423,
+            "stars": 75428,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1632,7 +1632,7 @@
             "open_issues": 120,
             "owner": "vuejs",
             "repo": "awesome-vue",
-            "stars": 73458,
+            "stars": 73457,
             "topics": []
           },
           "first_seen": "2026-08-28T23:04:45.908Z"
@@ -1653,7 +1653,7 @@
             "open_issues": 67,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33812,
+            "stars": 33810,
             "topics": []
           },
           "first_seen": "2026-08-28T23:04:45.908Z"
@@ -1702,7 +1702,7 @@
             "open_issues": 35,
             "owner": "awesome-css-group",
             "repo": "awesome-css",
-            "stars": 5672,
+            "stars": 5674,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1781,7 +1781,7 @@
             "open_issues": 28,
             "owner": "emijrp",
             "repo": "awesome-awesome",
-            "stars": 3253,
+            "stars": 3256,
             "topics": [
               "awesome",
               "awesome-list"
@@ -1826,7 +1826,7 @@
             "open_issues": 0,
             "owner": "petk",
             "repo": "awesome-jquery",
-            "stars": 982,
+            "stars": 981,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1939,7 +1939,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:05:35.001Z",
+    "last_updated": "2026-11-28T21:01:29.790Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of the latest posts, blogs and repositories related to JavaScript.",
