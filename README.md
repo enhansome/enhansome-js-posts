@@ -43,7 +43,7 @@ This list is the result of Pull Requests, reviews, ideas and work done by 10+ pe
 
 ## Angular
 
-* [Angular 8.0.0-RC.0 is out!](https://github.com/angular/angular/blob/master/CHANGELOG.md#800-rc0-2019-04-25) ⭐ 101,692 | 🐛 983 | 🌐 TypeScript | 📅 2026-12-02
+* [Angular 8.0.0-RC.0 is out!](https://github.com/angular/angular/blob/master/CHANGELOG.md#800-rc0-2019-04-25) ⭐ 101,689 | 🐛 736 | 🌐 TypeScript | 📅 2026-12-30
 * [Full Stack Angular PWA example app with NgRx & NestJS](https://github.com/avatsaev/angular-contacts-app-example) ⭐ 614 | 🐛 6 | 🌐 TypeScript | 📅 2023-02-12
 * [Angular v16 is here](https://blog.angular.io/angular-v16-is-here-4d7a28ec680d)
 * [What's New in Angular 16 and What To Expect](https://betterprogramming.pub/angular-16-whats-new-and-what-to-expect-e14e15e500f8)
@@ -138,32 +138,32 @@ This list is the result of Pull Requests, reviews, ideas and work done by 10+ pe
 
 ## Helper Components
 
-* [Ky: A Tiny, Elegant HTTP Client for Browsers Based on Fetch](https://github.com/sindresorhus/ky) ⭐ 17,254 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-09
-* [ApexCharts: A JavaScript Chart (and More) Library](https://github.com/apexcharts/apexcharts.js) ⭐ 15,189 | 🐛 265 | 🌐 JavaScript | 📅 2026-12-01
-* [Shepherd: Guide Your Users Through a Tour of Your App](https://github.com/shipshapecode/shepherd) ⭐ 13,843 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-23
-* [git-history: Quickly Browse the History of any GitHub File](https://github.com/pomber/git-history) ⭐ 13,681 | 🐛 96 | 🌐 JavaScript | 📅 2024-10-10
-* [Fiddle: The Easiest Way to Get Started with Electron](https://github.com/electron/fiddle) ⭐ 7,798 | 🐛 90 | 🌐 TypeScript | 📅 2026-12-02
-* [eslint-plugin-unicorn: Various Awesome ESLint Rules](https://github.com/sindresorhus/eslint-plugin-unicorn) ⭐ 5,306 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-01
-* [v8n: A JavaScript Fluent Validation Library](https://github.com/imbrn/v8n) ⭐ 4,140 | 🐛 0 | 🌐 JavaScript | 📅 2025-01-01
-* [Dembrandt: Extract design tokens and components from any site (Playwright)](https://github.com/dembrandt/dembrandt) ⭐ 4,133 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01
+* [Ky: A Tiny, Elegant HTTP Client for Browsers Based on Fetch](https://github.com/sindresorhus/ky) ⭐ 17,277 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-09
+* [ApexCharts: A JavaScript Chart (and More) Library](https://github.com/apexcharts/apexcharts.js) ⭐ 15,217 | 🐛 254 | 🌐 JavaScript | 📅 2027-01-01
+* [Shepherd: Guide Your Users Through a Tour of Your App](https://github.com/shipshapecode/shepherd) ⭐ 13,850 | 🐛 23 | 🌐 JavaScript | 📅 2026-12-14
+* [git-history: Quickly Browse the History of any GitHub File](https://github.com/pomber/git-history) ⭐ 13,673 | 🐛 96 | 🌐 JavaScript | 📅 2024-10-10
+* [Fiddle: The Easiest Way to Get Started with Electron](https://github.com/electron/fiddle) ⭐ 7,803 | 🐛 94 | 🌐 TypeScript | 📅 2026-12-31
+* [eslint-plugin-unicorn: Various Awesome ESLint Rules](https://github.com/sindresorhus/eslint-plugin-unicorn) ⭐ 5,310 | 🐛 8 | 🌐 JavaScript | 📅 2027-01-01
+* [Dembrandt: Extract design tokens and components from any site (Playwright)](https://github.com/dembrandt/dembrandt) ⭐ 4,404 | 🐛 7 | 🌐 TypeScript | 📅 2027-01-01
+* [v8n: A JavaScript Fluent Validation Library](https://github.com/imbrn/v8n) ⭐ 4,136 | 🐛 0 | 🌐 JavaScript | 📅 2025-01-01
 * [Panolens.js: A JavaScript Panorama Viewer Based on Three.js](https://github.com/pchen66/panolens.js) ⚠️ Archived
-* [Dumper.js: A Pretty Variable Inspector for Node](https://github.com/zeeshanu/dumper.js) ⭐ 2,747 | 🐛 9 | 🌐 JavaScript | 📅 2025-02-05
-* [Swagger Client: A JS Client to Fetch, Resolve, and Interact with Swagger/OpenAPI Documents](https://github.com/swagger-api/swagger-js) ⭐ 2,696 | 🐛 86 | 🌐 JavaScript | 📅 2026-11-25
-* [Nodebook: A Minimalist Node REPL with a Web-Based UI](https://github.com/netgusto/nodebook) ⭐ 1,640 | 🐛 36 | 🌐 Go | 📅 2024-05-15
-* [PrettyError: See Node.js Errors with Less Clutter and Better Formatting](https://github.com/AriaMinaei/pretty-error) ⭐ 1,526 | 🐛 27 | 🌐 CoffeeScript | 📅 2024-06-16
-* [Financial: A Zero-Dependency Financial Calculations Library](https://github.com/lmammino/financial#readme) ⭐ 727 | 🐛 3 | 🌐 TypeScript | 📅 2026-05-22
+* [Dumper.js: A Pretty Variable Inspector for Node](https://github.com/zeeshanu/dumper.js) ⭐ 2,742 | 🐛 9 | 🌐 JavaScript | 📅 2025-02-05
+* [Swagger Client: A JS Client to Fetch, Resolve, and Interact with Swagger/OpenAPI Documents](https://github.com/swagger-api/swagger-js) ⭐ 2,698 | 🐛 90 | 🌐 JavaScript | 📅 2026-12-29
+* [Nodebook: A Minimalist Node REPL with a Web-Based UI](https://github.com/netgusto/nodebook) ⭐ 1,636 | 🐛 36 | 🌐 Go | 📅 2024-05-15
+* [PrettyError: See Node.js Errors with Less Clutter and Better Formatting](https://github.com/AriaMinaei/pretty-error) ⭐ 1,524 | 🐛 27 | 🌐 CoffeeScript | 📅 2024-06-16
+* [Financial: A Zero-Dependency Financial Calculations Library](https://github.com/lmammino/financial#readme) ⭐ 727 | 🐛 7 | 🌐 TypeScript | 📅 2026-05-22
 * [ky-universal: Use Ky in Both Node.js and Browsers](https://github.com/sindresorhus/ky-universal) ⚠️ Archived
 * [rmodal.js: A Simple 1.2 KB Modal Dialog with No Dependencies](https://github.com/zewish/rmodal.js) ⭐ 664 | 🐛 0 | 🌐 JavaScript | 📅 2021-06-13
-* [crypto-random-string 5.0: Generate a Cryptographically Strong Random String](https://github.com/sindresorhus/crypto-random-string) ⭐ 594 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18
-* [PocketMocker: In-browser fetch/XHR interceptor for API mocking](https://github.com/tianchangNorth/pocket-mocker) ⭐ 523 | 🐛 3 | 🌐 TypeScript | 📅 2026-06-11
-* [Axax: Async Iterator Extensions for JavaScript e.g. `map`, `reduce`, `filter`, `flatMap`, etc.](https://github.com/jamiemccrindle/axax) ⭐ 505 | 🐛 10 | 🌐 TypeScript | 📅 2022-11-13
-* [FUNC: Another Simple Way to Build Command-Line Tools](https://github.com/unix/func) ⭐ 411 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-30
+* [crypto-random-string 5.0: Generate a Cryptographically Strong Random String](https://github.com/sindresorhus/crypto-random-string) ⭐ 593 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18
+* [PocketMocker: In-browser fetch/XHR interceptor for API mocking](https://github.com/tianchangNorth/pocket-mocker) ⭐ 525 | 🐛 4 | 🌐 TypeScript | 📅 2026-06-11
+* [Axax: Async Iterator Extensions for JavaScript e.g. `map`, `reduce`, `filter`, `flatMap`, etc.](https://github.com/jamiemccrindle/axax) ⭐ 505 | 🐛 11 | 🌐 TypeScript | 📅 2022-11-13
+* [FUNC: Another Simple Way to Build Command-Line Tools](https://github.com/unix/func) ⭐ 412 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-31
 * [Aeon: A Lightweight Date Picker Built with Web Components](https://github.com/lamplightdev/aeon) ⭐ 311 | 🐛 21 | 🌐 JavaScript | 📅 2023-01-06
 * [Composify: Embed a visual editor to compose pages from real React components](https://github.com/composify-js/composify) ⭐ 252 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-18
 * [new-tailwind-app: Set up a tailwind app with `npx new-tailwind-app`](https://github.com/msaaddev/new-tailwind-app) ⚠️ Archived
 * [Campkit: A Framework for Building Node.js Microservices Faster](https://github.com/getcampsite/campkit) ⭐ 125 | 🐛 22 | 🌐 TypeScript | 📅 2023-01-07
 * [Easy Attach: A Helper Tool To Dynamically Launch the Debugger](https://github.com/hediet/easy-attach) ⭐ 108 | 🐛 10 | 🌐 TypeScript | 📅 2023-04-30
-* [routeGen: Define Your API and SPA Routes in One Place, Then Use Them Globally](https://github.com/drewjbartlett/routegen) ⭐ 81 | 🐛 17 | 🌐 JavaScript | 📅 2022-12-07
+* [routeGen: Define Your API and SPA Routes in One Place, Then Use Them Globally](https://github.com/drewjbartlett/routegen) ⭐ 80 | 🐛 17 | 🌐 JavaScript | 📅 2022-12-07
 * [Oxfmt Beta: A Fast, Rust-Powered JavaScript Code Formatter](https://oxc.rs/blog/2026-02-24-oxfmt-beta)
 * [JSON Crack: Seamlessly visualize your JSON data instantly into graphs](https://jsoncrack.com/)
 * [Useful JavaScript Data Grid Libraries](https://www.smashingmagazine.com/2022/09/useful-javascript-data-grid-libraries/)
@@ -191,10 +191,10 @@ This list is the result of Pull Requests, reviews, ideas and work done by 10+ pe
 
 ## JavaScript
 
-* [30 Seconds of Code: A Curated Collection of Useful JavaScript Snippets](https://github.com/30-seconds/30-seconds-of-code#30-seconds-of-code) ⭐ 129,653 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-17
-* [33 Concepts Every JavaScript Developer Should Know](https://github.com/leonardomso/33-js-concepts#readme) ⭐ 66,530 | 🐛 10 | 🌐 JavaScript | 📅 2026-10-21
-* [43 JavaScript Questions, With Their Answers Explained](https://github.com/lydiahallie/javascript-questions) ⭐ 65,245 | 🐛 56 | 📅 2024-08-04
-* [Mastering Modular JavaScript](https://github.com/mjavascript/mastering-modular-javascript#readme) ⭐ 3,965 | 🐛 0 | 🌐 HTML | 📅 2020-10-14
+* [30 Seconds of Code: A Curated Collection of Useful JavaScript Snippets](https://github.com/30-seconds/30-seconds-of-code#30-seconds-of-code) ⭐ 129,919 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-23
+* [33 Concepts Every JavaScript Developer Should Know](https://github.com/leonardomso/33-js-concepts#readme) ⭐ 66,519 | 🐛 10 | 🌐 JavaScript | 📅 2026-10-21
+* [43 JavaScript Questions, With Their Answers Explained](https://github.com/lydiahallie/javascript-questions) ⭐ 65,220 | 🐛 59 | 📅 2024-08-04
+* [Mastering Modular JavaScript](https://github.com/mjavascript/mastering-modular-javascript#readme) ⭐ 3,964 | 🐛 0 | 🌐 HTML | 📅 2020-10-14
 * [The History of JavaScript](https://dev.to/iarchitsharma/the-history-of-javascript-5e98)
 * [Modern JS Cheatsheet](https://mbeaudru.github.io/modern-js-cheatsheet/)
 * [Safe Data Fetching in Modern JavaScript](https://www.builder.io/blog/safe-data-fetching)
@@ -252,11 +252,11 @@ This list is the result of Pull Requests, reviews, ideas and work done by 10+ pe
 
 ## Node.js
 
-* [A Growing Collection of 86 Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices#readme) ⭐ 105,792 | 🐛 139 | 🌐 Dockerfile | 📅 2026-06-15
-* [Got 9.0: A Powerful HTTP Request Library for Node.js](https://github.com/sindresorhus/got) ⭐ 14,971 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-20
-* [The fastest Node.js library for formatting terminal text with ANSI colors](https://github.com/lukeed/kleur) ⭐ 1,763 | 🐛 15 | 🌐 JavaScript | 📅 2023-06-07
-* [node-pg-migrate: Node.js Database Migration Management for PostgreSQL](https://github.com/salsita/node-pg-migrate) ⭐ 1,495 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-30
-* [See also deno: A secure TypeScript runtime on V8](https://github.com/ry/deno) ⭐ 446 | 🐛 0 | 🌐 TypeScript | 📅 2023-08-15
+* [A Growing Collection of 86 Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices#readme) ⭐ 105,832 | 🐛 144 | 🌐 Dockerfile | 📅 2026-06-15
+* [Got 9.0: A Powerful HTTP Request Library for Node.js](https://github.com/sindresorhus/got) ⭐ 14,965 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-16
+* [The fastest Node.js library for formatting terminal text with ANSI colors](https://github.com/lukeed/kleur) ⭐ 1,773 | 🐛 17 | 🌐 JavaScript | 📅 2023-06-07
+* [node-pg-migrate: Node.js Database Migration Management for PostgreSQL](https://github.com/salsita/node-pg-migrate) ⭐ 1,501 | 🐛 50 | 🌐 TypeScript | 📅 2027-01-01
+* [See also deno: A secure TypeScript runtime on V8](https://github.com/ry/deno) ⭐ 447 | 🐛 0 | 🌐 TypeScript | 📅 2023-08-15
 * [Using Redis with Node.js](https://www.sitepoint.com/using-redis-node-js/)
 * [Node v11.11.0 (Current) Released](https://nodejs.org/en/blog/release/v11.11.0/)
 * [Understanding Worker Threads in Node](https://nodesource.com/blog/worker-threads-nodejs)
@@ -295,7 +295,7 @@ This list is the result of Pull Requests, reviews, ideas and work done by 10+ pe
 
 ## Deno
 
-* [Deno 1.0.2 Released](https://github.com/denoland/deno/releases/tag/v1.0.2) ⭐ 109,101 | 🐛 1,783 | 🌐 Rust | 📅 2026-12-02
+* [Deno 1.0.2 Released](https://github.com/denoland/deno/releases/tag/v1.0.2) ⭐ 109,172 | 🐛 1,955 | 🌐 Rust | 📅 2026-12-30
 * [Survey Results and Roadmap 2024](https://deno.com/blog/2024-survey-results-and-roadmap)
 * [Learn Deno and Go Beyond Node.js](https://kinsta.com/blog/deno-js/)
 * [Writing a WebSocket server in JavaScript (Deno)](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_a_WebSocket_server_in_JavaScript_Deno)
@@ -355,7 +355,7 @@ This list is the result of Pull Requests, reviews, ideas and work done by 10+ pe
 
 ## Testing
 
-* [Comprehensive and exhaustive JavaScript & Node.js testing best practices (April 2022)](https://github.com/goldbergyoni/javascript-testing-best-practices) ⭐ 24,620 | 🐛 69 | 🌐 JavaScript | 📅 2024-06-27
+* [Comprehensive and exhaustive JavaScript & Node.js testing best practices (April 2022)](https://github.com/goldbergyoni/javascript-testing-best-practices) ⭐ 24,615 | 🐛 69 | 🌐 JavaScript | 📅 2024-06-27
 * [Wallaby.js: 15x Faster JavaScript/Jest Testing and Debugging](https://wallabyjs.com/?utm_source=awesome-js-posts\&utm_medium=github)
 * [End-to-End Testing Web Apps: The Painless Way](https://mtlynch.io/painless-web-app-testing/)
 * [Writing Testable Code](https://medium.com/feedzaitech/writing-testable-code-b3201d4538eb)
@@ -368,7 +368,7 @@ This list is the result of Pull Requests, reviews, ideas and work done by 10+ pe
 
 ## TypeScript
 
-* [Tips for performant TypeScript](https://github.com/microsoft/TypeScript/wiki/Performance) ⭐ 111,973 | 🐛 5,294 | 🌐 Go | 📅 2026-12-02
+* [Tips for performant TypeScript](https://github.com/microsoft/TypeScript/wiki/Performance) ⭐ 112,332 | 🐛 5,502 | 🌐 Go | 📅 2026-12-30
 * [Experiment: making TypeScript immutable-by-default](https://evanhahn.com/typescript-immutability-experiment/)
 * [JSDoc is TypeScript](https://culi.bearblog.dev/jsdoc-is-typescript/)
 * [Announcing TypeScript 5.0](https://devblogs.microsoft.com/typescript/announcing-typescript-5-0/)
@@ -388,7 +388,7 @@ This list is the result of Pull Requests, reviews, ideas and work done by 10+ pe
 
 ## VS Code
 
-* [Night Owl: A VS Code dark theme for contrast for nighttime coding](https://github.com/sdras/night-owl-vscode-theme) ⭐ 2,959 | 🐛 50 | 📅 2024-12-31
+* [Night Owl: A VS Code dark theme for contrast for nighttime coding](https://github.com/sdras/night-owl-vscode-theme) ⭐ 2,958 | 🐛 50 | 📅 2024-12-31
 * [Subliminal: An opinionated minimalistic VS Code theme for JavaScript](https://github.com/gaearon/subliminal) ⭐ 622 | 🐛 16 | 📅 2019-03-29
 * [Syntax Highlighting in VS Code for HTML Inside of JavaScript](https://github.com/mjbvz/vscode-lit-html) ⭐ 338 | 🐛 38 | 🌐 JavaScript | 📅 2023-03-02
 * [Curated List Of The Best VS Code Extension Lists](https://www.codewall.co.uk/curated-list-of-the-best-vs-code-extension-lists/)
@@ -396,10 +396,10 @@ This list is the result of Pull Requests, reviews, ideas and work done by 10+ pe
 
 ## Vue.js
 
-* [Markstream](https://github.com/Simon-He95/markstream-vue) ⭐ 3,065 | 🐛 0 | 🌐 Vue | 📅 2026-11-27 - Streaming Markdown renderer for AI chat across Vue, React, Svelte and Angular.
-* [Useful Vue patterns, techniques, tips and tricks and helpful curated links](https://github.com/learn-vuejs/vue-patterns) ⭐ 2,934 | 🐛 21 | 📅 2022-12-10
-* [Vue-stream-markdown: Streaming markdown renderer for Vue 3](https://github.com/jinghaihan/vue-stream-markdown) ⭐ 248 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-20
-* [Toastflow: TS-first toast engine for Vue 3](https://github.com/adrianjanocko/toastflow) ⭐ 210 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01
+* [Markstream](https://github.com/Simon-He95/markstream-vue) ⭐ 3,077 | 🐛 6 | 🌐 Vue | 📅 2027-01-01 - Streaming Markdown renderer for AI chat across Vue, React, Svelte and Angular.
+* [Useful Vue patterns, techniques, tips and tricks and helpful curated links](https://github.com/learn-vuejs/vue-patterns) ⭐ 2,931 | 🐛 21 | 📅 2022-12-10
+* [Vue-stream-markdown: Streaming markdown renderer for Vue 3](https://github.com/jinghaihan/vue-stream-markdown) ⭐ 247 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-24
+* [Toastflow: TS-first toast engine for Vue 3](https://github.com/adrianjanocko/toastflow) ⭐ 214 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-03
 * [Vue CLI 3.0 is here!](https://medium.com/the-vue-point/vue-cli-3-0-is-here-c42bebe28fbb)
 * [Vue 3 Migration Build: Safely upgrade your app to Vue 3 (Pt. 1)](https://www.vuemastery.com/blog/vue-3-migration-build/)
 * [How to Structure a Large Scale Vue.js Application](https://vueschool.io/articles/vuejs-tutorials/how-to-structure-a-large-scale-vue-js-application/)
@@ -454,7 +454,7 @@ This list is the result of Pull Requests, reviews, ideas and work done by 10+ pe
 
 ## MongoDB
 
-* [Mongoku: A neat, new Web interface for Mongo](https://github.com/huggingface/Mongoku#mongoku) ⭐ 1,427 | 🐛 42 | 🌐 Svelte | 📅 2026-11-16
+* [Mongoku: A neat, new Web interface for Mongo](https://github.com/huggingface/Mongoku#mongoku) ⭐ 1,429 | 🐛 44 | 🌐 Svelte | 📅 2026-12-16
 * [MongoDB Tutorial - CRUD app from scratch using Node.js](https://morioh.com/p/00a17923e850/mongodb-tutorial-crud-app-from-scratch-using-node-js)
 * [How To Merge Multiple SQL Tables Into One MongoDB Collection](https://studio3t.com/knowledge-base/articles/merge-multiple-sql-tables-to-mongodb/)
 * [30+ Common MongoDB Interview Questions and Answers (v 4.0 Update)](https://www.fullstack.cafe/blog/30-best-mongodb-interview-questions-and-answers)
@@ -495,21 +495,21 @@ This list is the result of Pull Requests, reviews, ideas and work done by 10+ pe
 
 ## Other Awesome Lists
 
-* [sindresorhus/awesome](https://github.com/sindresorhus/awesome) ⭐ 546,269 | 🐛 102 | 📅 2026-09-02
+* [sindresorhus/awesome](https://github.com/sindresorhus/awesome) ⭐ 562,511 | 🐛 101 | 📅 2026-09-02
 * [maximAbramchuck/awesome-interviews](https://github.com/MaximAbramchuck/awesome-interview-questions) ⚠️ Archived
-* [enaqx/awesome-react](https://github.com/enaqx/awesome-react) ⭐ 75,455 | 🐛 54 | 📅 2026-09-04
-* [Vue.js/awesome-vue](https://github.com/vuejs/awesome-vue) ⭐ 73,447 | 🐛 123 | 📅 2026-11-03
-* [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,820 | 🐛 68 | 🌐 Ruby | 📅 2024-06-02
-* [davidsonfellipe/awesome-wpo](https://github.com/davidsonfellipe/awesome-wpo) ⭐ 9,213 | 🐛 79 | 📅 2026-10-16
-* [sotayamashita/awesome-css](https://github.com/sotayamashita/awesome-css) ⭐ 5,674 | 🐛 37 | 📅 2026-11-24
-* [nuxt-community/awesome-nuxt](https://github.com/nuxt-community/awesome-nuxt) ⭐ 5,556 | 🐛 38 | 📅 2026-10-10
-* [willianjusten/awesome-svg](https://github.com/willianjusten/awesome-svg) ⭐ 4,667 | 🐛 106 | 🌐 Shell | 📅 2026-07-16
-* [emijrp/awesome-awesome](https://github.com/emijrp/awesome-awesome) ⭐ 3,254 | 🐛 29 | 📅 2024-07-31
+* [enaqx/awesome-react](https://github.com/enaqx/awesome-react) ⭐ 75,762 | 🐛 68 | 📅 2026-09-04
+* [Vue.js/awesome-vue](https://github.com/vuejs/awesome-vue) ⭐ 73,397 | 🐛 158 | 📅 2026-11-03
+* [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,856 | 🐛 66 | 🌐 Ruby | 📅 2024-06-02
+* [davidsonfellipe/awesome-wpo](https://github.com/davidsonfellipe/awesome-wpo) ⭐ 9,269 | 🐛 112 | 📅 2026-12-19
+* [sotayamashita/awesome-css](https://github.com/sotayamashita/awesome-css) ⭐ 5,686 | 🐛 19 | 📅 2026-12-23
+* [nuxt-community/awesome-nuxt](https://github.com/nuxt-community/awesome-nuxt) ⭐ 5,565 | 🐛 43 | 📅 2026-10-10
+* [willianjusten/awesome-svg](https://github.com/willianjusten/awesome-svg) ⭐ 4,666 | 🐛 166 | 🌐 Shell | 📅 2026-07-16
+* [emijrp/awesome-awesome](https://github.com/emijrp/awesome-awesome) ⭐ 3,257 | 🐛 29 | 📅 2024-07-31
 * [gianarb/awesome-angularjs](https://github.com/gianarb/awesome-angularjs) ⚠️ Archived
-* [peterkokot/awesome-jquery](https://github.com/peterkokot/awesome-jquery) ⭐ 982 | 🐛 0 | 📅 2026-01-01
-* [styfle/awesome-desktop-js](https://github.com/styfle/awesome-desktop-js) ⭐ 874 | 🐛 7 | 📅 2026-11-27
-* [obetomuniz/awesome-webcomponents](https://github.com/obetomuniz/awesome-webcomponents) ⭐ 646 | 🐛 4 | 📅 2024-01-15
-* [sadcitizen/awesome-backbone](https://github.com/sadcitizen/awesome-backbone) ⭐ 408 | 🐛 3 | 📅 2018-03-20
+* [peterkokot/awesome-jquery](https://github.com/peterkokot/awesome-jquery) ⭐ 982 | 🐛 0 | 📅 2027-01-01
+* [styfle/awesome-desktop-js](https://github.com/styfle/awesome-desktop-js) ⭐ 875 | 🐛 9 | 📅 2026-11-27
+* [obetomuniz/awesome-webcomponents](https://github.com/obetomuniz/awesome-webcomponents) ⭐ 646 | 🐛 7 | 📅 2024-01-15
+* [sadcitizen/awesome-backbone](https://github.com/sadcitizen/awesome-backbone) ⭐ 407 | 🐛 3 | 📅 2018-03-20
 * [peterkokot/awesome-dojo](https://github.com/peterkokot/awesome-dojo) ⭐ 99 | 🐛 0 | 📅 2026-10-26
 
 ## Contributing
@@ -518,4 +518,4 @@ This list is the result of Pull Requests, reviews, ideas and work done by 10+ pe
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
